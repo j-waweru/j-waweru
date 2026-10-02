@@ -2,67 +2,22 @@
 
 ## Profile
 
-Applied Computing graduate from KCA University focused on ethical hacking, vulnerability research, and penetration testing.
+Applied Computing graduate from KCA University specializing in **Digital Forensics, Incident Response (DFIR), Windows security, network analysis, and malware analysis**.
 
-Hands-on experience analyzing web application security flaws. 
+Building practical cybersecurity skills through hands-on forensic investigations, incident-response labs, network analysis, malware-analysis exercises, reverse engineering, and security research.
 
-Building practical skills through crackmes, CTF challenges, DVWA, TryHackMe, PortSwigger Web Security Academy.
+My technical background includes **Windows and Linux systems, PowerShell, Python, C, networking, Sysinternals, Wireshark, and reverse engineering**. I am particularly interested in understanding what happened during a security incident, identifying the relevant evidence, reconstructing events, and analyzing suspicious programs and system behavior.
 
-Low-level / Systems Programming Enthusiast.
+I also maintain a strong interest in **low-level systems, reverse engineering, and malware analysis**, which I am developing alongside my DFIR work.
 
 ---
 
 ## Technical Focus
 
-* **Vulnerability Research & Pentesting:** Web app security, enumeration, exploitation basics, and attack surface analysis in lab environments
-* * **Systems Security:** OS internals, process behavior, memory management, and exploitation fundamentals
----
+* **Digital Forensics:** Windows artifacts, filesystem analysis, Registry analysis, Event Logs, forensic triage, timeline reconstruction, evidence analysis
+* **Incident Response:** Incident triage, IOC identification, investigation methodology, host-based investigation, threat hunting fundamentals, MITRE ATT&CK
+* **Network Forensics:** Wireshark, PCAP analysis, DNS, TCP/IP, HTTP/HTTPS traffic analysis, network IOC identification
+* **Malware Analysis:** Static analysis, dynamic analysis, PE files, behavioral analysis, Ghidra, REMnux, Sysinternals
+* **Reverse Engineering:** x86 assembly, program-flow analysis, debugging, Windows APIs, binary analysis
+* **Automation:** Python and PowerShell scripting for investigation and repetitive DFIR tasks
 
-## Technical Skills
-
-### Vulnerability Research & Pentesting
-
-* DVWA (Damn Vulnerable Web App)
-* Burp Suite and Zed Attack Proxy
-* SQL Injection ,Cross-Site Scripting (XSS)
-* PortSwigger Web Security Academy
-* TryHackMe (Junior Pentesting Path)
-* Basic exploitation methodology
-
-### Programming
-
-* C ,Python
-* Git & GitHub
-* Neovim and VsCode
-
-### Operating Systems & Tools
-
-* Linux (intermediate)
-* Kali Linux and REMnux
-* Nmap, Wireshark ,Netdiscover
----
-
-## Projects
-
-* **Cyber Security Lab**
-  [https://github.com/j-waweru/CyberSecLearning.git](https://github.com/j-waweru/CyberSecLearning.git)
-  Pentesting and Web vulnerability testing lab
-
-* **Reverse Engineering Lab**
-  [https://github.com/j-waweru/reverse-engineering-lab.git](https://github.com/j-waweru/reverse-engineering-lab.git)
-  Crackmes, binary analysis notes, reverse engineering experiments, and writeups
-
----
-
-## Currently Learning
-
-* PortSwigger Web Security Academy (web exploitation training)
-* Reverse Engineering for Begineers (Denis Yurichev)
----
-
-## How to Reach Me
-
-* GitHub: [https://github.com/j-waweru/](https://github.com/j-waweru/)
-* Email: [jwaweruw@proton.me](mailto:jwaweruw@proton.me)
-
----
